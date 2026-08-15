@@ -1,2 +1,2 @@
 # File-lar-bilan-ishlash
-Ma'lumotlarni truli xil formatdagi file laga yozish va api dan malumotni olish
+Ma'lumotlarni tuurrli xil formatdagi file laga yozish va api dan malumotni olish
